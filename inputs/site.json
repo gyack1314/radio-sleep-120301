@@ -1,0 +1,100 @@
+{
+  "sites": {
+    "A": {
+      "battery": "BA",
+      "backhaul": "X",
+      "runKw": 8,
+      "legacyOnlyKw": 5,
+      "wakeKw": 15,
+      "wakeS": 16,
+      "bands": [
+        "nr78",
+        "legacy"
+      ]
+    },
+    "B": {
+      "battery": "BA",
+      "backhaul": "Y",
+      "runKw": 7,
+      "wakeKw": 17,
+      "wakeS": 24,
+      "bands": [
+        "legacy",
+        "nr28"
+      ]
+    },
+    "C": {
+      "battery": "BC",
+      "backhaul": "X",
+      "runKw": 6,
+      "wakeKw": 12,
+      "wakeS": 12,
+      "bands": [
+        "nr78",
+        "nr28"
+      ]
+    }
+  },
+  "supply": {
+    "BA": {
+      "maxKw": 24,
+      "kWh": [
+        2.2,
+        3.1
+      ]
+    },
+    "BC": {
+      "maxKw": 18,
+      "kWh": [
+        3.2,
+        4.1
+      ]
+    }
+  },
+  "backhaul": {
+    "X": {
+      "mbps": 100
+    },
+    "Y": {
+      "mbps": 68
+    }
+  },
+  "zones": {
+    "market": {
+      "indoor": true,
+      "minMbps": 26,
+      "allowed": [
+        "A",
+        "B"
+      ],
+      "maxSwitchS": 37,
+      "band": "legacy"
+    },
+    "road": {
+      "indoor": false,
+      "minMbps": 32,
+      "allowed": [
+        "A",
+        "C"
+      ],
+      "maxSwitchS": 48,
+      "band": "nr78"
+    },
+    "clinic": {
+      "indoor": true,
+      "minMbps": 34,
+      "allowed": [
+        "B",
+        "C"
+      ],
+      "maxSwitchS": 46,
+      "band": "nr28"
+    },
+    "booth": {
+      "wired": true,
+      "local": "B",
+      "minMbps": 4,
+      "maxSwitchS": 10
+    }
+  }
+}

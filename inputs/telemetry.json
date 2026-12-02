@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "receivedAt": 71,
+      "device": "A",
+      "type": "coverage",
+      "payload": {
+        "at": 70,
+        "market": [
+          29,
+          34
+        ],
+        "road": [
+          38,
+          42
+        ]
+      }
+    },
+    {
+      "receivedAt": 72,
+      "device": "B",
+      "type": "coverage",
+      "payload": {
+        "at": 71,
+        "market": [
+          33,
+          39
+        ],
+        "clinic": [
+          38,
+          42
+        ]
+      }
+    },
+    {
+      "receivedAt": 73,
+      "device": "C",
+      "type": "coverage",
+      "payload": {
+        "at": 72,
+        "road": [
+          39,
+          54
+        ],
+        "clinic": [
+          31,
+          37
+        ]
+      }
+    },
+    {
+      "receivedAt": 84,
+      "device": "B",
+      "type": "sleep-accepted",
+      "payload": {
+        "change": "rev7",
+        "edition": "b3",
+        "at": 82
+      }
+    },
+    {
+      "receivedAt": 87,
+      "device": "A",
+      "type": "handoff",
+      "payload": {
+        "zone": "market",
+        "change": "rev7",
+        "phase": "started",
+        "mbps": [
+          24,
+          29
+        ],
+        "at": 86
+      }
+    },
+    {
+      "receivedAt": 93,
+      "device": "A",
+      "type": "handoff",
+      "payload": {
+        "zone": "market",
+        "change": "rev7",
+        "phase": "carrying",
+        "mbps": [
+          28,
+          32
+        ],
+        "at": 92
+      }
+    },
+    {
+      "receivedAt": 94,
+      "device": "B",
+      "type": "power",
+      "payload": {
+        "change": "rev7",
+        "state": "low",
+        "kw": 2,
+        "at": 93
+      }
+    },
+    {
+      "receivedAt": 102,
+      "device": "X",
+      "type": "backhaul",
+      "payload": {
+        "mbps": [
+          45,
+          52
+        ],
+        "at": 100
+      }
+    },
+    {
+      "receivedAt": 106,
+      "device": "BA",
+      "type": "power",
+      "payload": {
+        "maxKw": 24,
+        "loadKw": [
+          10,
+          12
+        ],
+        "at": 105
+      }
+    },
+    {
+      "receivedAt": 109,
+      "device": "B",
+      "type": "wake-accepted",
+      "payload": {
+        "change": "rev8",
+        "edition": "b3",
+        "at": 108
+      }
+    },
+    {
+      "receivedAt": 117,
+      "device": "C",
+      "type": "handoff",
+      "payload": {
+        "zone": "road",
+        "change": "rev9",
+        "phase": "carrying",
+        "mbps": [
+          35,
+          41
+        ],
+        "at": 116
+      }
+    },
+    {
+      "receivedAt": 119,
+      "device": "A",
+      "type": "power",
+      "payload": {
+        "change": "rev9",
+        "state": "legacy-only",
+        "kw": 5,
+        "at": 118
+      }
+    },
+    {
+      "receivedAt": 120,
+      "device": "B",
+      "type": "power",
+      "payload": {
+        "change": "rev7",
+        "state": "low",
+        "kw": 2,
+        "at": 93
+      }
+    },
+    {
+      "receivedAt": 134,
+      "device": "B",
+      "type": "power",
+      "payload": {
+        "change": "rev8",
+        "state": "radio-ready",
+        "kw": 7,
+        "at": 133
+      }
+    }
+  ]
+}
